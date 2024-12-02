@@ -1,6 +1,6 @@
 # Database Schema and Backend Routes
 ## Database Schema
-![image](https://github.com/user-attachments/assets/eb202308-3509-4b7c-af16-f2e3759e3c60)
+![image](https://github.com/user-attachments/assets/84a9d3e0-42cb-4326-84d7-ede86cb72db8)
 
 ## Backend Routes
 
